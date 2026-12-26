@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Still Diary — interface illustration</title><desc id="desc">The diary's three-column workspace, with an empty journal and editor. No personal diary entries are shown.</desc>
+<defs>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#26362e} .serif{font-family:Georgia,serif} .muted{fill:#7c8379} .green{fill:#275b4b} .white{fill:#fff} .small{font-size:14px} .tiny{font-size:12px} .bold{font-weight:700} .rule{stroke:#dedfd6;stroke-width:1} .panel{fill:#fcfbf7;stroke:#dedfd6;stroke-width:1}
+  </style>
+</defs>
+<rect width="1440" height="900" fill="#fcfbf7"/>
+<rect width="238" height="900" fill="#edeee5"/>
+<rect x="238" width="335" height="900" fill="#f5f5ee"/>
+<path d="M238 0V900M573 0V900M573 65H1440" class="rule"/>
+<rect x="24" y="29" width="46" height="46" rx="14" fill="#275b4b"/><text x="47" y="61" font-size="31" text-anchor="middle" class="serif white">s.</text>
+<text x="83" y="55" font-size="28" class="serif bold">still.</text><text x="83" y="72" font-size="9" letter-spacing="1.5" class="muted bold">PERSONAL JOURNAL</text>
+<rect x="20" y="111" width="198" height="46" rx="10" fill="#275b4b"/><text x="35" y="140" font-size="19" class="white">+</text><text x="62" y="140" font-size="15" class="white bold">New entry</text>
+<rect x="20" y="183" width="198" height="43" rx="8" fill="#e0e8da"/>
+<text x="35" y="210" class="green bold" font-size="15">▤  Journal</text><text x="201" y="210" class="green small" text-anchor="end">0</text>
+<text x="35" y="260" font-size="15" class="muted">▦  Calendar</text><text x="35" y="310" font-size="15" class="muted">♡  Favorites</text><text x="35" y="360" font-size="15" class="muted">▥  Insights</text>
+<rect x="20" y="745" width="198" height="60" rx="12" fill="none" stroke="#daddd3"/><text x="35" y="769" class="green bold small">♢  Just for you</text><text x="52" y="789" class="muted tiny">Stored on this device</text>
+<text x="35" y="850" class="muted small">⚙  Settings</text><text x="119" y="882" text-anchor="middle" class="muted tiny">A little space for yourself.</text>
+<text x="262" y="40" class="green bold tiny" letter-spacing="1.8">YOUR SPACE</text><text x="262" y="83" class="serif" font-size="36">Journal</text>
+<rect x="258" y="112" width="294" height="42" rx="8" class="panel"/><text x="271" y="138" class="small muted">⌕  Search your entries</text>
+<text x="262" y="189" class="tiny muted">0 entries</text><text x="546" y="189" text-anchor="end" class="small bold green">Newest first⌄</text>
+<rect x="381" y="248" width="47" height="47" rx="14" class="panel"/><text x="404" y="278" text-anchor="middle" font-size="22" class="green">▤</text>
+<text x="404" y="328" text-anchor="middle" class="bold" font-size="15">Your story starts here</text><text x="404" y="351" text-anchor="middle" class="small muted">Every day holds something worth</text><text x="404" y="371" text-anchor="middle" class="small muted">remembering.</text>
+<rect x="323" y="394" width="162" height="44" rx="8" class="panel"/><text x="404" y="421" text-anchor="middle" class="bold green small">Write your first entry</text>
+<path class="rule" d="M238 859H573"/><circle cx="262" cy="880" r="3" fill="#719779"/><text x="275" y="884" class="tiny muted">Local storage</text>
+<text x="606" y="39" class="small muted">Journal  /</text><text x="683" y="39" class="small bold">Today</text>
+<text x="1342" y="39" text-anchor="end" class="tiny muted">✓ Ready to write</text><rect x="1361" y="18" width="36" height="36" rx="8" class="panel"/><text x="1379" y="42" text-anchor="middle" font-size="20" class="muted">☾</text>
+<text x="648" y="119" class="small bold green">▦  Today</text><text x="648" y="143" class="small muted">A new journal entry</text>
+<rect x="1287" y="106" width="36" height="36" rx="8" class="panel"/><text x="1305" y="131" text-anchor="middle" font-size="21" class="muted">♡</text>
+<text x="648" y="218" font-size="43" class="serif muted">Give today a title…</text>
+<text x="648" y="285" class="small muted">How are you feeling?</text>
+<g transform="translate(800 254)">
+<g transform="translate(0 0)"><rect width="52" height="58" rx="10" class="panel"/><circle cx="26" cy="21" r="12" fill="#f1c34e"/><circle cx="21" cy="19" r="1.6" fill="#634a23"/><circle cx="31" cy="19" r="1.6" fill="#634a23"/><path d="M20 24Q26 30 32 24" stroke="#634a23" stroke-width="1.5" fill="none" stroke-linecap="round"/><text x="26" y="47" text-anchor="middle" class="tiny muted">Great</text></g><g transform="translate(59 0)"><rect width="52" height="58" rx="10" class="panel"/><circle cx="26" cy="21" r="12" fill="#f1c34e"/><circle cx="21" cy="19" r="1.6" fill="#634a23"/><circle cx="31" cy="19" r="1.6" fill="#634a23"/><path d="M20 24Q26 30 32 24" stroke="#634a23" stroke-width="1.5" fill="none" stroke-linecap="round"/><text x="26" y="47" text-anchor="middle" class="tiny muted">Good</text></g><g transform="translate(118 0)"><rect width="52" height="58" rx="10" class="panel"/><circle cx="26" cy="21" r="12" fill="#f1c34e"/><circle cx="21" cy="19" r="1.6" fill="#634a23"/><circle cx="31" cy="19" r="1.6" fill="#634a23"/><path d="M21 26H31" stroke="#634a23" stroke-width="1.5" fill="none" stroke-linecap="round"/><text x="26" y="47" text-anchor="middle" class="tiny muted">Okay</text></g><g transform="translate(177 0)"><rect width="52" height="58" rx="10" class="panel"/><circle cx="26" cy="21" r="12" fill="#f1c34e"/><circle cx="21" cy="19" r="1.6" fill="#634a23"/><circle cx="31" cy="19" r="1.6" fill="#634a23"/><path d="M20 28Q26 22 32 28" stroke="#634a23" stroke-width="1.5" fill="none" stroke-linecap="round"/><text x="26" y="47" text-anchor="middle" class="tiny muted">Low</text></g><g transform="translate(236 0)"><rect width="52" height="58" rx="10" class="panel"/><circle cx="26" cy="21" r="12" fill="#f1c34e"/><circle cx="21" cy="19" r="1.6" fill="#634a23"/><circle cx="31" cy="19" r="1.6" fill="#634a23"/><path d="M20 28Q26 22 32 28" stroke="#634a23" stroke-width="1.5" fill="none" stroke-linecap="round"/><text x="26" y="47" text-anchor="middle" class="tiny muted">Rough</text></g>
+</g>
+<path class="rule" d="M648 334H1358"/><text x="648" y="385" class="serif muted" font-size="21">What’s on your mind today? Start wherever you are…</text>
+<text x="648" y="651" class="small muted">◇  Add a tag</text>
+<path class="rule" d="M648 677H1358"/><text x="648" y="706" class="tiny muted">0 words  ·  0 min read</text><text x="1358" y="706" text-anchor="end" class="small bold green">✓ Save entry</text>
+<rect x="648" y="739" width="710" height="83" rx="13" fill="#f5f5ee" stroke="#dedfd6"/><text x="674" y="792" font-size="43" class="green serif">“</text><text x="718" y="765" class="tiny bold green" letter-spacing="1.5">A MOMENT TO REFLECT</text><text x="718" y="790" font-size="19" class="serif" font-style="italic">What would you tell your future self about this moment?</text>
+<text x="1420" y="884" text-anchor="end" class="tiny muted">Interface illustration</text>
+</svg>
